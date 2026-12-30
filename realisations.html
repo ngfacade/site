@@ -11,6 +11,8 @@
 @font-face{font-family:'Poppins';font-style:normal;font-weight:500;font-display:swap;src:url(fonts/poppins-latin-500-normal.woff2) format('woff2')}
 @font-face{font-family:'Poppins';font-style:normal;font-weight:600;font-display:swap;src:url(fonts/poppins-latin-600-normal.woff2) format('woff2')}
 @font-face{font-family:'Poppins';font-style:normal;font-weight:700;font-display:swap;src:url(fonts/poppins-latin-700-normal.woff2) format('woff2')}
+.exemple{font-size:.9rem;color:var(--texte-doux);margin:0}.exemple a{color:var(--graphite);text-decoration:underline;text-decoration-color:var(--moutarde);text-underline-offset:3px}.exemple a:hover{color:var(--moutarde)}
+.real .vers{display:inline-flex;align-items:center;gap:8px;margin-top:14px;font-weight:600;font-size:.9rem;text-decoration:none;border-bottom:2px solid var(--moutarde);padding-bottom:3px;align-self:flex-start;justify-self:start;width:fit-content}.real .vers svg{width:15px;height:15px;transition:transform .2s}.real .vers:hover svg{transform:translateX(4px)}.real{scroll-margin-top:110px}
 </style>
 <style>
 /* Mise en page : sections pleine largeur alternant chaux / enduit / graphite, contenu centré sur 1200px.
@@ -34,7 +36,7 @@
 [hidden]{display:none!important}
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--chaux);color:var(--graphite);font-family:var(--font);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
-img{max-width:100%;display:block}
+img{max-width:100%;height:auto;display:block}
 a{color:inherit}
 h1,h2,h3{margin:0;line-height:1.15;text-wrap:balance;font-weight:600}
 p{margin:0}
@@ -307,6 +309,9 @@ footer a:hover{color:var(--moutarde-clair)}
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -354,104 +359,112 @@ footer a:hover{color:var(--moutarde-clair)}
   <section class="reals">
     <div class="wrap">
       <div class="grille-r" id="grille-r">
-        <article class="real">
-          <button class="ph" type="button" data-photos="img/real-colombieres-1.jpg|img/real-colombieres-2.jpg|img/real-colombieres-3.jpg|img/real-colombieres-4.jpg|img/real-colombieres-5.jpg|img/real-colombieres-6.jpg|img/real-colombieres-7.jpg" aria-label="Voir les photos : Surélévation d'une école, Versoix"><img src="img/real-colombieres-1.jpg" alt="Surélévation d'une école, Versoix" loading="lazy"><span class="cat">Isolation · Crépi</span><span class="nb"><svg><use href="#i-photos"/></svg>7 photos</span></button>
+        <article class="real" id="r-colombieres">
+          <button class="ph" type="button" data-photos="img/real-colombieres-1.jpg|img/real-colombieres-2.jpg|img/real-colombieres-3.jpg|img/real-colombieres-4.jpg|img/real-colombieres-5.jpg|img/real-colombieres-6.jpg|img/real-colombieres-7.jpg" aria-label="Voir les photos : Surélévation d'une école, Versoix"><img src="img/real-colombieres-1.jpg" width="1050" height="1400" alt="Surélévation d'une école, Versoix" loading="lazy"><span class="cat">Isolation · Crépi</span><span class="nb"><svg><use href="#i-photos"/></svg>7 photos</span></button>
           <div class="corps">
             <span class="lieu"><svg><use href="#i-pin"/></svg>Versoix</span>
-            <h2>Surélévation d'une école</h2>
+            <h2>Surélévation d'une école à Versoix</h2>
             <p>Isolation de la surélévation en laine de roche, puis finition en crépi minéral à la chaux.</p>
             <details>
               <summary>Les détails du chantier</summary>
               <ul><li><span><b>Lieu :</b> Versoix</span></li><li><span><b>Bâtiment :</b> École, surélévation</span></li><li><span><b>Travaux :</b> Isolation thermique par l'extérieur et crépi</span></li><li><span><b>Matériaux :</b> Laine de roche, crépi minéral à la chaux</span></li></ul>
             </details>
+            <a class="lien vers" href="services.html#isolation">En savoir plus sur l'isolation de façade <svg><use href="#i-arrow"/></svg></a>
           </div>
         </article>
-        <article class="real">
-          <button class="ph" type="button" data-photos="img/real-cornillons-3.jpg|img/real-cornillons-1.jpg|img/real-cornillons-2.jpg|img/real-cornillons-4.jpg|img/real-cornillons-5.jpg|img/real-cornillons-6.jpg" aria-label="Voir les photos : Transformation et extension d'une villa, Pregny-Chambésy"><img src="img/real-cornillons-3.jpg" alt="Transformation et extension d'une villa, Pregny-Chambésy" loading="lazy"><span class="cat">Isolation · Pierre</span><span class="nb"><svg><use href="#i-photos"/></svg>6 photos</span></button>
+        <article class="real" id="r-cornillons">
+          <button class="ph" type="button" data-photos="img/real-cornillons-3.jpg|img/real-cornillons-1.jpg|img/real-cornillons-2.jpg|img/real-cornillons-4.jpg|img/real-cornillons-5.jpg|img/real-cornillons-6.jpg" aria-label="Voir les photos : Transformation et extension d'une villa, Pregny-Chambésy"><img src="img/real-cornillons-3.jpg" width="1050" height="1400" alt="Transformation et extension d'une villa, Pregny-Chambésy" loading="lazy"><span class="cat">Isolation · Pierre</span><span class="nb"><svg><use href="#i-photos"/></svg>6 photos</span></button>
           <div class="corps">
             <span class="lieu"><svg><use href="#i-pin"/></svg>Pregny-Chambésy</span>
-            <h2>Transformation et extension d'une villa</h2>
+            <h2>Transformation et extension d'une villa à Pregny-Chambésy</h2>
             <p>Isolation de la villa transformée et agrandie, avec une finition qui associe la pierre et le crépi.</p>
             <details>
               <summary>Les détails du chantier</summary>
               <ul><li><span><b>Lieu :</b> Pregny-Chambésy</span></li><li><span><b>Bâtiment :</b> Villa, transformation et extension</span></li><li><span><b>Travaux :</b> Isolation, finition pierre et crépi</span></li></ul>
             </details>
+            <a class="lien vers" href="services.html#pierre">En savoir plus sur la pierre <svg><use href="#i-arrow"/></svg></a>
           </div>
         </article>
-        <article class="real">
-          <button class="ph" type="button" data-photos="img/real-grandes-communes-2.jpg|img/real-grandes-communes-1.jpg" aria-label="Voir les photos : Rénovation énergétique d'un grand immeuble, Onex"><img src="img/real-grandes-communes-2.jpg" alt="Rénovation énergétique d'un grand immeuble, Onex" loading="lazy"><span class="cat">Rénovation énergétique</span><span class="nb"><svg><use href="#i-photos"/></svg>2 photos</span></button>
+        <article class="real" id="r-grandes-communes">
+          <button class="ph" type="button" data-photos="img/real-grandes-communes-2.jpg|img/real-grandes-communes-1.jpg" aria-label="Voir les photos : Rénovation énergétique d'un grand immeuble, Onex"><img src="img/real-grandes-communes-2.jpg" width="1050" height="1400" alt="Rénovation énergétique d'un grand immeuble, Onex" loading="lazy"><span class="cat">Rénovation énergétique</span><span class="nb"><svg><use href="#i-photos"/></svg>2 photos</span></button>
           <div class="corps">
             <span class="lieu"><svg><use href="#i-pin"/></svg>Onex</span>
-            <h2>Rénovation énergétique d'un grand immeuble</h2>
+            <h2>Rénovation énergétique d'un grand immeuble à Onex</h2>
             <p>Isolation des édicules, puis reprise de la peinture et du crépi des façades et des balcons.</p>
             <details>
               <summary>Les détails du chantier</summary>
               <ul><li><span><b>Lieu :</b> Onex</span></li><li><span><b>Bâtiment :</b> Grand bâtiment de logements</span></li><li><span><b>Travaux :</b> Isolation des édicules, peinture et crépi</span></li></ul>
             </details>
+            <a class="lien vers" href="services.html#isolation">En savoir plus sur l'isolation de façade <svg><use href="#i-arrow"/></svg></a>
           </div>
         </article>
-        <article class="real">
-          <button class="ph" type="button" data-photos="img/real-degallier-2.jpg|img/real-degallier-1.jpg|img/real-degallier-3.jpg|img/real-degallier-4.jpg" aria-label="Voir les photos : Isolation d'un bâtiment neuf, Versoix"><img src="img/real-degallier-2.jpg" alt="Isolation d'un bâtiment neuf, Versoix" loading="lazy"><span class="cat">Isolation · Crépi</span><span class="nb"><svg><use href="#i-photos"/></svg>4 photos</span></button>
+        <article class="real" id="r-degallier">
+          <button class="ph" type="button" data-photos="img/real-degallier-2.jpg|img/real-degallier-1.jpg|img/real-degallier-3.jpg|img/real-degallier-4.jpg" aria-label="Voir les photos : Isolation d'un bâtiment neuf, Versoix"><img src="img/real-degallier-2.jpg" width="1050" height="1400" alt="Isolation d'un bâtiment neuf, Versoix" loading="lazy"><span class="cat">Isolation · Crépi</span><span class="nb"><svg><use href="#i-photos"/></svg>4 photos</span></button>
           <div class="corps">
             <span class="lieu"><svg><use href="#i-pin"/></svg>Versoix</span>
-            <h2>Isolation d'un bâtiment neuf</h2>
+            <h2>Isolation d'un bâtiment neuf à Versoix</h2>
             <p>Isolation complète des façades d'un bâtiment neuf, avec une finition en crépi dentelé.</p>
             <details>
               <summary>Les détails du chantier</summary>
               <ul><li><span><b>Lieu :</b> Versoix</span></li><li><span><b>Bâtiment :</b> Bâtiment neuf</span></li><li><span><b>Travaux :</b> Isolation et crépi</span></li><li><span><b>Matériaux :</b> Crépi dentelé</span></li></ul>
             </details>
+            <a class="lien vers" href="services.html#isolation">En savoir plus sur l'isolation de façade <svg><use href="#i-arrow"/></svg></a>
           </div>
         </article>
-        <article class="real">
-          <button class="ph" type="button" data-photos="img/real-peutasse-2.jpg|img/real-peutasse-1.jpg" aria-label="Voir les photos : Immeuble de logements neuf, La Croix-de-Bosson"><img src="img/real-peutasse-2.jpg" alt="Immeuble de logements neuf, La Croix-de-Bosson" loading="lazy"><span class="cat">Isolation · Crépi</span><span class="nb"><svg><use href="#i-photos"/></svg>2 photos</span></button>
+        <article class="real" id="r-peutasse">
+          <button class="ph" type="button" data-photos="img/real-peutasse-2.jpg|img/real-peutasse-1.jpg" aria-label="Voir les photos : Immeuble de logements neuf, La Croix-de-Bosson"><img src="img/real-peutasse-2.jpg" width="1050" height="1400" alt="Immeuble de logements neuf, La Croix-de-Bosson" loading="lazy"><span class="cat">Isolation · Crépi</span><span class="nb"><svg><use href="#i-photos"/></svg>2 photos</span></button>
           <div class="corps">
             <span class="lieu"><svg><use href="#i-pin"/></svg>La Croix-de-Bosson</span>
-            <h2>Immeuble de logements neuf</h2>
+            <h2>Immeuble de logements neuf à La Croix-de-Bosson</h2>
             <p>Isolation des façades d'un bâtiment de logements neuf et finition en crépi.</p>
             <details>
               <summary>Les détails du chantier</summary>
               <ul><li><span><b>Lieu :</b> La Croix-de-Bosson</span></li><li><span><b>Bâtiment :</b> Bâtiment de logements neuf</span></li><li><span><b>Travaux :</b> Isolation et crépi</span></li></ul>
             </details>
+            <a class="lien vers" href="services.html#crepi">En savoir plus sur le crépi <svg><use href="#i-arrow"/></svg></a>
           </div>
         </article>
-        <article class="real">
-          <button class="ph" type="button" data-photos="img/real-pralet-3.jpg|img/real-pralet-1.jpg|img/real-pralet-2.jpg|img/real-pralet-4.jpg" aria-label="Voir les photos : Ravalement de deux immeubles, Founex"><img src="img/real-pralet-3.jpg" alt="Ravalement de deux immeubles, Founex" loading="lazy"><span class="cat">Ravalement</span><span class="nb"><svg><use href="#i-photos"/></svg>4 photos</span></button>
+        <article class="real" id="r-pralet">
+          <button class="ph" type="button" data-photos="img/real-pralet-3.jpg|img/real-pralet-1.jpg|img/real-pralet-2.jpg|img/real-pralet-4.jpg" aria-label="Voir les photos : Ravalement de deux immeubles, Founex"><img src="img/real-pralet-3.jpg" width="1050" height="1400" alt="Ravalement de deux immeubles, Founex" loading="lazy"><span class="cat">Ravalement</span><span class="nb"><svg><use href="#i-photos"/></svg>4 photos</span></button>
           <div class="corps">
             <span class="lieu"><svg><use href="#i-pin"/></svg>Founex</span>
-            <h2>Ravalement de deux immeubles</h2>
+            <h2>Ravalement de deux immeubles à Founex</h2>
             <p>Ravalement complet des façades de deux bâtiments de logements.</p>
             <details>
               <summary>Les détails du chantier</summary>
               <ul><li><span><b>Lieu :</b> Founex</span></li><li><span><b>Bâtiment :</b> Deux bâtiments de logements</span></li><li><span><b>Travaux :</b> Ravalement de façade</span></li></ul>
             </details>
+            <a class="lien vers" href="services.html#entretien">En savoir plus sur l'entretien de façade <svg><use href="#i-arrow"/></svg></a>
           </div>
         </article>
-        <article class="real">
-          <button class="ph" type="button" data-photos="img/real-pilotis-1.jpg" aria-label="Voir les photos : Maison de deux logements, Corsier"><img src="img/real-pilotis-1.jpg" alt="Maison de deux logements, Corsier" loading="lazy"><span class="cat">Isolation · Crépi</span></button>
+        <article class="real" id="r-pilotis">
+          <button class="ph" type="button" data-photos="img/real-pilotis-1.jpg" aria-label="Voir les photos : Maison de deux logements, Corsier"><img src="img/real-pilotis-1.jpg" width="1050" height="1400" alt="Maison de deux logements, Corsier" loading="lazy"><span class="cat">Isolation · Crépi</span></button>
           <div class="corps">
             <span class="lieu"><svg><use href="#i-pin"/></svg>Corsier</span>
-            <h2>Maison de deux logements</h2>
+            <h2>Maison de deux logements à Corsier</h2>
             <p>Isolation en laine minérale et finition en crépi taloché à l'ancienne.</p>
             <details>
               <summary>Les détails du chantier</summary>
               <ul><li><span><b>Lieu :</b> Corsier</span></li><li><span><b>Bâtiment :</b> Maison de deux logements</span></li><li><span><b>Travaux :</b> Isolation et crépi</span></li><li><span><b>Matériaux :</b> Laine minérale, crépi taloché à l'ancienne</span></li></ul>
             </details>
+            <a class="lien vers" href="services.html#isolation">En savoir plus sur l'isolation de façade <svg><use href="#i-arrow"/></svg></a>
           </div>
         </article>
-        <article class="real">
-          <button class="ph" type="button" data-photos="img/real-montbrillant-1.jpg" aria-label="Voir les photos : Ravalement d'un immeuble genevois, Genève"><img src="img/real-montbrillant-1.jpg" alt="Ravalement d'un immeuble genevois, Genève" loading="lazy"><span class="cat">Ravalement · Isolation</span></button>
+        <article class="real" id="r-montbrillant">
+          <button class="ph" type="button" data-photos="img/real-montbrillant-1.jpg" aria-label="Voir les photos : Ravalement d'un immeuble genevois, Genève"><img src="img/real-montbrillant-1.jpg" width="1050" height="1400" alt="Ravalement d'un immeuble genevois, Genève" loading="lazy"><span class="cat">Ravalement · Isolation</span></button>
           <div class="corps">
             <span class="lieu"><svg><use href="#i-pin"/></svg>Genève</span>
-            <h2>Ravalement d'un immeuble genevois</h2>
+            <h2>Ravalement d'un immeuble à Genève</h2>
             <p>Dépose de l'ancien crépi, isolation en aérogel, un isolant très mince adapté aux façades existantes, puis nouveau crépi.</p>
             <details>
               <summary>Les détails du chantier</summary>
               <ul><li><span><b>Lieu :</b> Genève</span></li><li><span><b>Bâtiment :</b> Immeuble existant</span></li><li><span><b>Travaux :</b> Dépose du crépi, isolation et nouveau crépi</span></li><li><span><b>Matériaux :</b> Isolant aérogel, crépi</span></li></ul>
             </details>
+            <a class="lien vers" href="services.html#isolation">En savoir plus sur l'isolation de façade <svg><use href="#i-arrow"/></svg></a>
           </div>
         </article>
-        <article class="real">
-          <button class="ph" type="button" data-photos="img/real-montagne-1.jpg|img/real-montagne-2.jpg|img/real-montagne-3.jpg|img/real-montagne-4.jpg" aria-label="Voir les photos : Façade ventilée en briquettes"><img src="img/real-montagne-1.jpg" alt="Façade ventilée en briquettes" loading="lazy"><span class="cat">Façade ventilée</span><span class="nb"><svg><use href="#i-photos"/></svg>4 photos</span></button>
+        <article class="real" id="r-montagne">
+          <button class="ph" type="button" data-photos="img/real-montagne-1.jpg|img/real-montagne-2.jpg|img/real-montagne-3.jpg|img/real-montagne-4.jpg" aria-label="Voir les photos : Façade ventilée en briquettes"><img src="img/real-montagne-1.jpg" width="1050" height="1400" alt="Façade ventilée en briquettes" loading="lazy"><span class="cat">Façade ventilée</span><span class="nb"><svg><use href="#i-photos"/></svg>4 photos</span></button>
           <div class="corps">
             
             <h2>Façade ventilée en briquettes</h2>
@@ -460,6 +473,7 @@ footer a:hover{color:var(--moutarde-clair)}
               <summary>Les détails du chantier</summary>
               <ul><li><span><b>Bâtiment :</b> Immeuble de logements neuf</span></li><li><span><b>Travaux :</b> Façade ventilée</span></li><li><span><b>Matériaux :</b> Briquettes de parement</span></li></ul>
             </details>
+            <a class="lien vers" href="services.html#facade-ventilee">En savoir plus sur la façade ventilée <svg><use href="#i-arrow"/></svg></a>
           </div>
         </article>
       </div>
@@ -506,7 +520,7 @@ footer a:hover{color:var(--moutarde-clair)}
             <a href="mailto:info@ngfacades.ch"><svg><use href="#i-mail"/></svg>info@ngfacades.ch</a>
           </div>
           <div class="personne">
-            <img src="img/nathan.jpg" alt="Portrait de Nathan Guedj">
+            <img src="img/nathan.jpg" width="640" height="640" alt="Portrait de Nathan Guedj" loading="lazy">
             <div><b>Nathan Guedj</b><span>Ingénieur en construction,<br>directeur</span></div>
           </div>
         </div>

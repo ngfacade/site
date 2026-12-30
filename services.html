@@ -11,6 +11,8 @@
 @font-face{font-family:'Poppins';font-style:normal;font-weight:500;font-display:swap;src:url(fonts/poppins-latin-500-normal.woff2) format('woff2')}
 @font-face{font-family:'Poppins';font-style:normal;font-weight:600;font-display:swap;src:url(fonts/poppins-latin-600-normal.woff2) format('woff2')}
 @font-face{font-family:'Poppins';font-style:normal;font-weight:700;font-display:swap;src:url(fonts/poppins-latin-700-normal.woff2) format('woff2')}
+.exemple{font-size:.9rem;color:var(--texte-doux);margin:0}.exemple a{color:var(--graphite);text-decoration:underline;text-decoration-color:var(--moutarde);text-underline-offset:3px}.exemple a:hover{color:var(--moutarde)}
+.real .vers{display:inline-flex;align-items:center;gap:8px;margin-top:14px;font-weight:600;font-size:.9rem;text-decoration:none;border-bottom:2px solid var(--moutarde);padding-bottom:3px;align-self:flex-start;justify-self:start;width:fit-content}.real .vers svg{width:15px;height:15px;transition:transform .2s}.real .vers:hover svg{transform:translateX(4px)}.real{scroll-margin-top:110px}
 </style>
 <style>
 /* Mise en page : sections pleine largeur alternant chaux / enduit / graphite, contenu centré sur 1200px.
@@ -34,7 +36,7 @@
 [hidden]{display:none!important}
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--chaux);color:var(--graphite);font-family:var(--font);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
-img{max-width:100%;display:block}
+img{max-width:100%;height:auto;display:block}
 a{color:inherit}
 h1,h2,h3{margin:0;line-height:1.15;text-wrap:balance;font-weight:600}
 p{margin:0}
@@ -308,6 +310,9 @@ footer a:hover{color:var(--moutarde-clair)}
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -370,11 +375,12 @@ footer a:hover{color:var(--moutarde-clair)}
     <div class="wrap">
       <article class="svc-b" id="isolation">
         <div class="rang">
-          <div class="photo"><img src="img/service-isolation.jpg" alt="Échafaudage sur une façade en cours d'isolation"></div>
+          <div class="photo"><img src="img/service-isolation.jpg" width="900" height="1200" alt="Échafaudage sur une façade en cours d'isolation"></div>
           <div class="texte">
             <span class="eyebrow">Par l'extérieur (ITE)</span>
             <h2>Isolation de façade</h2>
             <p>L'isolation thermique par l'extérieur (ITE), aussi appelée isolation périphérique, consiste à envelopper le bâtiment d'une couche d'isolant. Elle est fixée sur les murs extérieurs, puis recouverte d'un crépi.</p><p>Votre bâtiment garde la chaleur en hiver et reste frais en été. Vous ne perdez aucune place à l'intérieur et vous pouvez rester chez vous pendant les travaux. C'est aussi l'occasion de refaire l'aspect de la façade.</p>
+            <p class="exemple">Exemples de chantier : <a href="realisations.html#r-colombieres">surélévation d'une école à Versoix</a> · <a href="realisations.html#r-montbrillant">ravalement d'un immeuble à Genève</a></p>
             <a class="lien" href="#devis">Demander un devis <svg><use href="#i-arrow"/></svg></a>
           </div>
         </div>
@@ -386,11 +392,12 @@ footer a:hover{color:var(--moutarde-clair)}
       </article>
       <article class="svc-b" id="crepi">
         <div class="rang">
-          <div class="photo"><img src="img/service-crepi.jpg" alt="Application de crépi à la truelle"></div>
+          <div class="photo"><img src="img/service-crepi.jpg" width="900" height="506" alt="Application de crépi à la truelle" loading="lazy"></div>
           <div class="texte">
             <span class="eyebrow">Taloché, ribé, texturé…</span>
             <h2>Crépi</h2>
             <p>Le crépi est la couche de finition appliquée sur la façade. Il protège le mur de la pluie et lui donne son aspect : sa couleur et son relief.</p><p>Nous posons des crépis neufs, sur un mur ou sur une isolation, et nous reprenons les crépis abîmés. Vous choisissez la finition et la teinte.</p>
+            <p class="exemple">Exemples de chantier : <a href="realisations.html#r-degallier">isolation d'un bâtiment neuf à Versoix</a> · <a href="realisations.html#r-pilotis">maison de deux logements à Corsier</a></p>
             <a class="lien" href="#devis">Demander un devis <svg><use href="#i-arrow"/></svg></a>
           </div>
         </div>
@@ -402,11 +409,12 @@ footer a:hover{color:var(--moutarde-clair)}
       </article>
       <article class="svc-b" id="pierre">
         <div class="rang">
-          <div class="photo"><img src="img/service-pierre.jpg" alt="Parement en pierre"></div>
+          <div class="photo"><img src="img/service-pierre.jpg" width="900" height="675" alt="Parement en pierre" loading="lazy"></div>
           <div class="texte">
             <span class="eyebrow">Pose et rénovation</span>
             <h2>Pierre</h2>
             <p>La pierre habille une façade ou un soubassement avec un matériau naturel, solide et élégant. Elle se pose en plaques ou en plaquettes, collées ou fixées sur le mur.</p><p>Nous posons des parements neufs et nous remettons en état les façades en pierre existantes.</p>
+            <p class="exemple">Exemple de chantier : <a href="realisations.html#r-cornillons">transformation et extension d'une villa à Pregny-Chambésy</a></p>
             <a class="lien" href="#devis">Demander un devis <svg><use href="#i-arrow"/></svg></a>
           </div>
         </div>
@@ -418,11 +426,12 @@ footer a:hover{color:var(--moutarde-clair)}
       </article>
       <article class="svc-b" id="brique">
         <div class="rang">
-          <div class="photo"><img src="img/service-brique.jpg" alt="Mur en brique"></div>
+          <div class="photo"><img src="img/service-brique.jpg" width="900" height="600" alt="Mur en brique" loading="lazy"></div>
           <div class="texte">
             <span class="eyebrow">Brique et briquette</span>
             <h2>Brique</h2>
             <p>La brique donne une façade chaleureuse, qui vieillit bien et demande peu d'entretien.</p><p>Elle se pose en brique apparente ou en briquette : une fine tranche de brique collée sur le mur. La briquette peut aussi servir de finition sur une façade isolée.</p>
+            <p class="exemple">Exemple de chantier : <a href="realisations.html#r-montagne">façade ventilée en briquettes</a></p>
             <a class="lien" href="#devis">Demander un devis <svg><use href="#i-arrow"/></svg></a>
           </div>
         </div>
@@ -434,11 +443,12 @@ footer a:hover{color:var(--moutarde-clair)}
       </article>
       <article class="svc-b" id="peinture">
         <div class="rang">
-          <div class="photo"><img src="img/service-peinture.jpg" alt="Peinture d'une façade au rouleau"></div>
+          <div class="photo"><img src="img/service-peinture.jpg" width="900" height="675" alt="Peinture d'une façade au rouleau" loading="lazy"></div>
           <div class="texte">
             <span class="eyebrow">Peinture extérieure</span>
             <h2>Peinture</h2>
             <p>Une peinture de façade redonne de l'éclat à votre bâtiment et protège le mur de la pluie, du soleil et de la pollution.</p><p>Le résultat dépend surtout de la préparation : le mur doit être propre, sain et réparé avant de peindre.</p>
+            <p class="exemple">Exemple de chantier : <a href="realisations.html#r-grandes-communes">rénovation énergétique d'un grand immeuble à Onex</a></p>
             <a class="lien" href="#devis">Demander un devis <svg><use href="#i-arrow"/></svg></a>
           </div>
         </div>
@@ -450,11 +460,12 @@ footer a:hover{color:var(--moutarde-clair)}
       </article>
       <article class="svc-b" id="entretien">
         <div class="rang">
-          <div class="photo"><img src="img/service-nettoyage.jpg" alt="Lavage à haute pression"></div>
+          <div class="photo"><img src="img/service-nettoyage.jpg" width="900" height="600" alt="Lavage à haute pression" loading="lazy"></div>
           <div class="texte">
             <span class="eyebrow">Lavage à haute pression</span>
             <h2>Entretien de façade</h2>
             <p>Avec le temps, la pollution, la pluie et les mousses salissent une façade. Un entretien régulier la garde propre et prolonge sa durée de vie.</p><p>C'est aussi un bon moyen de repérer tôt une fissure ou un défaut, avant qu'il ne s'aggrave.</p>
+            <p class="exemple">Exemple de chantier : <a href="realisations.html#r-pralet">ravalement de deux immeubles à Founex</a></p>
             <a class="lien" href="#devis">Demander un devis <svg><use href="#i-arrow"/></svg></a>
           </div>
         </div>
@@ -466,11 +477,12 @@ footer a:hover{color:var(--moutarde-clair)}
       </article>
       <article class="svc-b" id="facade-ventilee">
         <div class="rang">
-          <div class="photo"><img src="img/service-ventilee.jpg" alt="Façade ventilée d'un bâtiment moderne"></div>
+          <div class="photo"><img src="img/service-ventilee.jpg" width="900" height="1200" alt="Façade ventilée d'un bâtiment moderne" loading="lazy"></div>
           <div class="texte">
             <span class="eyebrow">Maison ou immeuble</span>
             <h2>Façade ventilée</h2>
             <p>Une façade ventilée se compose de trois couches : un isolant fixé au mur, un espace où l'air circule, puis un revêtement posé sur une structure.</p><p>L'air qui passe derrière le revêtement évacue l'humidité et protège l'isolant. C'est une solution robuste et durable, pour une maison comme pour un immeuble.</p>
+            <p class="exemple">Exemple de chantier : <a href="realisations.html#r-montagne">façade ventilée en briquettes</a></p>
             <a class="lien" href="#devis">Demander un devis <svg><use href="#i-arrow"/></svg></a>
           </div>
         </div>
@@ -482,7 +494,7 @@ footer a:hover{color:var(--moutarde-clair)}
       </article>
       <article class="svc-b" id="carbonatation">
         <div class="rang">
-          <div class="photo"><img src="img/service-carbonatation.jpg" alt="Façade en béton"></div>
+          <div class="photo"><img src="img/service-carbonatation.jpg" width="900" height="598" alt="Façade en béton" loading="lazy"></div>
           <div class="texte">
             <span class="eyebrow">Protection anti-carbonatation</span>
             <h2>Protection anti-carbonatation</h2>
@@ -527,7 +539,7 @@ footer a:hover{color:var(--moutarde-clair)}
             <a href="mailto:info@ngfacades.ch"><svg><use href="#i-mail"/></svg>info@ngfacades.ch</a>
           </div>
           <div class="personne">
-            <img src="img/nathan.jpg" alt="Portrait de Nathan Guedj">
+            <img src="img/nathan.jpg" width="640" height="640" alt="Portrait de Nathan Guedj" loading="lazy">
             <div><b>Nathan Guedj</b><span>Ingénieur en construction,<br>directeur</span></div>
           </div>
         </div>

@@ -34,7 +34,7 @@
 [hidden]{display:none!important}
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--chaux);color:var(--graphite);font-family:var(--font);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
-img{max-width:100%;display:block}
+img{max-width:100%;height:auto;display:block}
 a{color:inherit}
 h1,h2,h3{margin:0;line-height:1.15;text-wrap:balance;font-weight:600}
 p{margin:0}
@@ -259,6 +259,10 @@ footer a:hover{color:var(--moutarde-clair)}
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "HomeAndConstructionBusiness", "name": "NG Façades", "legalName": "NG Façades Sàrl", "url": "https://ngfacades.ch/", "logo": "https://ngfacades.ch/img/logo-carre.png", "image": "https://ngfacades.ch/img/partage.jpg", "description": "Création, rénovation et isolation de façades à Genève et à Lausanne. Visite sur place et devis gratuits.", "telephone": "+41782302841", "email": "info@ngfacades.ch", "address": {"@type": "PostalAddress", "streetAddress": "Avenue du Mail 15", "postalCode": "1205", "addressLocality": "Genève", "addressCountry": "CH"}, "areaServed": [{"@type": "City", "name": "Genève"}, {"@type": "City", "name": "Lausanne"}], "founder": {"@type": "Person", "name": "Nathan Guedj", "jobTitle": "Ingénieur en construction, directeur"}, "sameAs": ["https://www.instagram.com/ngfacades/", "https://www.linkedin.com/company/ngfacades", "https://www.facebook.com/profile.php?id=61594982879251"], "priceRange": "Sur devis"}</script>
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preload" as="image" href="img/hero-banniere.jpg">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -316,7 +320,7 @@ footer a:hover{color:var(--moutarde-clair)}
   <!-- Notre histoire -->
   <section class="histoire" id="histoire">
     <div class="wrap">
-      <div class="histoire-photo"><img src="img/histoire.jpg" alt="Façade d'une maison ancienne avec volets"></div>
+      <div class="histoire-photo"><img src="img/histoire.jpg" width="933" height="1400" alt="Façade d'une maison ancienne avec volets" loading="lazy"></div>
       <div>
         <span class="eyebrow">Notre histoire</span>
         <h2>Une expertise technique au service de vos façades.</h2>
@@ -352,14 +356,14 @@ footer a:hover{color:var(--moutarde-clair)}
         </div>
       </div>
       <div class="track" id="track">
-        <a class="card" href="services.html#isolation"><div class="img"><img src="img/service-isolation.jpg" alt="Isolation de façade par l'extérieur"></div><div class="body"><div><h3>Isolation</h3><small>Par l'extérieur (ITE)</small></div></div></a>
-        <a class="card" href="services.html#crepi"><div class="img"><img src="img/service-crepi.jpg" alt="Façade en crépi"></div><div class="body"><div><h3>Crépi</h3><small>Taloché, ribé, texturé…</small></div></div></a>
-        <a class="card" href="services.html#pierre"><div class="img"><img src="img/service-pierre.jpg" alt="Façade en pierre"></div><div class="body"><div><h3>Pierre</h3><small>Pose et rénovation</small></div></div></a>
-        <a class="card" href="services.html#brique"><div class="img"><img src="img/service-brique.jpg" alt="Façade en brique"></div><div class="body"><div><h3>Brique</h3><small>Brique et briquette</small></div></div></a>
-        <a class="card" href="services.html#peinture"><div class="img"><img src="img/service-peinture.jpg" alt="Peinture de façade"></div><div class="body"><div><h3>Peinture</h3><small>Peinture extérieure</small></div></div></a>
-        <a class="card" href="services.html#entretien"><div class="img"><img src="img/service-nettoyage.jpg" alt="Entretien et nettoyage de façade"></div><div class="body"><div><h3>Entretien</h3><small>Lavage à haute pression</small></div></div></a>
-        <a class="card" href="services.html#facade-ventilee"><div class="img"><img src="img/service-ventilee.jpg" alt="Façade ventilée"></div><div class="body"><div><h3>Façade ventilée</h3><small>Maison ou immeuble</small></div></div></a>
-        <a class="card" href="services.html#carbonatation"><div class="img"><img src="img/service-carbonatation.jpg" alt="Protection anti-carbonatation d'une façade en béton"></div><div class="body"><div><h3>Carbonatation</h3><small>Protection anti-carbonatation</small></div></div></a>
+        <a class="card" href="services.html#isolation"><div class="img"><img src="img/service-isolation.jpg" width="900" height="1200" alt="Isolation de façade par l'extérieur" loading="lazy"></div><div class="body"><div><h3>Isolation</h3><small>Par l'extérieur (ITE)</small></div></div></a>
+        <a class="card" href="services.html#crepi"><div class="img"><img src="img/service-crepi.jpg" width="900" height="506" alt="Façade en crépi" loading="lazy"></div><div class="body"><div><h3>Crépi</h3><small>Taloché, ribé, texturé…</small></div></div></a>
+        <a class="card" href="services.html#pierre"><div class="img"><img src="img/service-pierre.jpg" width="900" height="675" alt="Façade en pierre" loading="lazy"></div><div class="body"><div><h3>Pierre</h3><small>Pose et rénovation</small></div></div></a>
+        <a class="card" href="services.html#brique"><div class="img"><img src="img/service-brique.jpg" width="900" height="600" alt="Façade en brique" loading="lazy"></div><div class="body"><div><h3>Brique</h3><small>Brique et briquette</small></div></div></a>
+        <a class="card" href="services.html#peinture"><div class="img"><img src="img/service-peinture.jpg" width="900" height="675" alt="Peinture de façade" loading="lazy"></div><div class="body"><div><h3>Peinture</h3><small>Peinture extérieure</small></div></div></a>
+        <a class="card" href="services.html#entretien"><div class="img"><img src="img/service-nettoyage.jpg" width="900" height="600" alt="Entretien et nettoyage de façade" loading="lazy"></div><div class="body"><div><h3>Entretien</h3><small>Lavage à haute pression</small></div></div></a>
+        <a class="card" href="services.html#facade-ventilee"><div class="img"><img src="img/service-ventilee.jpg" width="900" height="1200" alt="Façade ventilée" loading="lazy"></div><div class="body"><div><h3>Façade ventilée</h3><small>Maison ou immeuble</small></div></div></a>
+        <a class="card" href="services.html#carbonatation"><div class="img"><img src="img/service-carbonatation.jpg" width="900" height="598" alt="Protection anti-carbonatation d'une façade en béton" loading="lazy"></div><div class="body"><div><h3>Carbonatation</h3><small>Protection anti-carbonatation</small></div></div></a>
       </div>
       <a class="btn btn-ghost all" href="services.html">Voir tous nos services <svg><use href="#i-arrow"/></svg></a>
     </div>
@@ -393,7 +397,7 @@ footer a:hover{color:var(--moutarde-clair)}
             <a href="mailto:info@ngfacades.ch"><svg><use href="#i-mail"/></svg>info@ngfacades.ch</a>
           </div>
           <div class="personne">
-            <img src="img/nathan.jpg" alt="Portrait de Nathan Guedj">
+            <img src="img/nathan.jpg" width="640" height="640" alt="Portrait de Nathan Guedj" loading="lazy">
             <div><b>Nathan Guedj</b><span>Ingénieur en construction,<br>directeur</span></div>
           </div>
         </div>

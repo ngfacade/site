@@ -7,3 +7,5 @@ Les pages du site (`index.html`, `services.html`, `realisations.html`, `mentions
 - `build.py` : assemble les pages.
 
 Pour modifier le site, on change un morceau dans `parts/`, puis on relance `build.py`. Les chemins de dossiers dans `build.py` sont à adapter à l'endroit où on travaille.
+
+> Depuis le 30.12.2026, les pages publiées à la racine du dépôt (index.html, services.html, realisations.html, mentions-legales.html) font référence : elles contiennent des réglages de référencement (titres, données structurées, liens, icône) qui ne sont pas encore reportés dans les fichiers de ce dossier. Modifier directement les pages publiées.
