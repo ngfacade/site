@@ -3,9 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>NG Façades – Accueil</title>
-<meta name="robots" content="noindex, nofollow">
-<meta name="description" content="NG Façades : création, rénovation et isolation de façades à Genève et à Lausanne. Visite sur place et devis gratuits.">
+<title>NG Façades – Mentions légales</title>
+<meta name="description" content="Mentions légales et politique de confidentialité du site NG Façades.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap">
@@ -243,6 +242,17 @@ footer a:hover{color:var(--moutarde-clair)}
   .chiffres div{font-size:.78rem}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+/* ---------- Mentions légales et confidentialité : texte formel, sans mise en forme ---------- */
+.legal-page .wrap{max-width:860px;padding-block:clamp(36px,4.5vw,56px) clamp(48px,6vw,72px)}
+.legal-page h1{font-size:1rem;font-weight:500;line-height:1.4;margin-bottom:22px}
+.legal-page section{scroll-margin-top:110px}
+.legal-page section+section{margin-top:22px}
+.legal-page h2{font-size:.82rem;font-weight:500;line-height:1.5;margin-bottom:4px}
+.legal-page p{color:var(--texte-doux);font-size:.82rem;line-height:1.6;text-align:justify}
+.legal-page p+p{margin-top:6px}
+.legal-page mark{background:#F6E3B4;color:var(--graphite);padding:0 4px;border-radius:2px}
+@media (max-width:620px){.legal-page p{text-align:left}}
 </style>
 </head>
 <body>
@@ -269,140 +279,35 @@ footer a:hover{color:var(--moutarde-clair)}
   <div class="wrap">
     <a class="logo" href="index.html" aria-label="NG Façades, accueil"><img src="img/logo-couleur.svg" alt="NG Façades"></a>
     <nav class="nav" id="nav" aria-label="Menu principal">
-      <a href="index.html" aria-current="page">Accueil</a>
+      <a href="index.html">Accueil</a>
       <a href="services.html">Nos services</a>
       <a href="realisations.html">Nos réalisations</a>
-      <a class="btn btn-primary" href="#devis">Demander un devis</a>
+      <a class="btn btn-primary" href="index.html#devis">Demander un devis</a>
     </nav>
     <button class="burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
   </div>
 </header>
 
 <main>
-  <!-- Accroche -->
-  <section class="hero on-dark">
+  <div class="legal-page">
     <div class="wrap">
-      <span class="eyebrow">Façades &amp; isolation · Genève · Lausanne</span>
-      <h1>Créer, rénover et <em>isoler</em> vos façades.</h1>
-      <p class="lead">Visite sur place et devis gratuits.</p>
-    </div>
-  </section>
+      <h1>Mentions légales et politique de confidentialité</h1>
 
-  <!-- Engagements -->
-  <section class="engagements on-dark" aria-label="Nos engagements">
-    <ul class="wrap">
-      <li><svg><use href="#e-calendar"/></svg><div><b>Votre chantier, notre priorité</b><span>Planning et budget respectés</span></div></li>
-      <li><svg><use href="#e-person"/></svg><div><b>Un interlocuteur unique</b><span>Du début à la fin</span></div></li>
-      <li><svg><use href="#e-wall"/></svg><div><b>Un travail durable</b><span>Des matériaux de qualité</span></div></li>
-      <li><svg><use href="#e-ruler"/></svg><div><b>Normes respectées</b><span>SIA et AEAI</span></div></li>
-    </ul>
-  </section>
+      <section id="mentions">
+        <h2>Mentions légales</h2>
+        <p>Éditeur du site : NG Façades Sàrl, Avenue du Mail 15, 1205 Genève, Suisse. Responsable : Nathan Guedj, directeur. Téléphone : +41 78 230 28 41. E-mail : info@ngfacades.ch. Numéro d'entreprise (IDE) : CHE-142.081.393. Hébergement : GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis.</p>
+        <p>Les informations publiées sur ce site sont données à titre indicatif et ne constituent pas une offre ferme. Seul un devis écrit de NG Façades engage l'entreprise. NG Façades met le site à jour avec soin, mais ne peut pas garantir que toutes les informations sont complètes et exactes à tout moment.</p>
+        <p>Les textes, le logo, les illustrations et les photos de ce site appartiennent à NG Façades ou sont utilisés avec l'accord de leurs auteurs. Toute reproduction est soumise à l'autorisation écrite de NG Façades.</p>
+        <p>Ce site est soumis au droit suisse. En cas de litige, les tribunaux de Genève sont compétents, sous réserve des dispositions légales impératives.</p>
+      </section>
 
-  <!-- Notre histoire -->
-  <section class="histoire" id="histoire">
-    <div class="wrap">
-      <div class="histoire-photo"><img src="img/histoire.jpg" alt="Façade d'une maison ancienne avec volets"></div>
-      <div>
-        <span class="eyebrow">Notre histoire</span>
-        <h2>Une expertise technique au service de vos façades.</h2>
-        <div class="texte">
-          <p>NG Façades est née de la volonté de mettre une expertise technique et une solide expérience du terrain au service des particuliers et des professionnels à Genève et à Lausanne.</p>
-          <p>Avec plus de 10 ans d'expérience dans le secteur de la construction, NG Façades met son savoir-faire au service de tous types de bâtiments, des villas aux immeubles et PPE.</p>
-          <p>Aujourd'hui, nous intervenons sur des projets allant de la création de façades à leur rénovation et leur entretien : crépi, brique, briquette, pierre, peinture extérieure, lavage à haute pression, traitement de la carbonatation, isolation thermique par l'extérieur (ITE), mise en conformité énergétique et façades ventilées.</p>
-          <p>Chaque bâtiment a ses propres caractéristiques et ses propres contraintes. Nous prenons donc le temps de comprendre chaque projet afin de proposer une solution adaptée, durable et cohérente avec les besoins du bâtiment.</p>
-          <p>Notre approche repose sur des échanges simples et transparents, un travail soigné et une attention particulière portée à la qualité et à la durabilité des réalisations.</p>
-          <p>NG Façades, une expertise de terrain pour créer, rénover et isoler durablement vos façades.</p>
-        </div>
-        <div class="chiffres">
-          <div><b>10+</b>ans d'expérience<br>dans la construction</div>
-          <div><b>1</b>interlocuteur<br>pour tout le chantier</div>
-          <div><b>0 CHF</b>pour la visite<br>et le devis</div>
-        </div>
-      </div>
+      <section id="confidentialite">
+        <h2>Politique de confidentialité</h2>
+        <p>NG Façades, Avenue du Mail 15, 1205 Genève, est responsable du traitement des données que vous lui transmettez par le formulaire de devis, par e-mail, par téléphone ou par WhatsApp. Ces données servent uniquement à traiter votre demande et, le cas échéant, à établir un devis et à réaliser les travaux. Elles transitent par les services informatiques qui font fonctionner ce site et la messagerie de NG Façades (hébergement, formulaire, e-mail), dont certains sont situés hors de Suisse. Pour toute question ou demande concernant vos données : info@ngfacades.ch.</p>
+      </section>
     </div>
-  </section>
+  </div>
 
-  <!-- Services -->
-  <section class="services" id="services">
-    <div class="wrap">
-      <div class="services-head">
-        <div>
-          <span class="eyebrow">Nos services</span>
-          <h2>Tout pour votre façade.</h2>
-          <p>De la petite réparation à l'isolation complète, nous intervenons sur tous types de façades.</p>
-        </div>
-        <div class="arrows">
-          <button type="button" id="prev" aria-label="Services précédents"><svg><use href="#i-left"/></svg></button>
-          <button type="button" id="next" aria-label="Services suivants"><svg><use href="#i-arrow"/></svg></button>
-        </div>
-      </div>
-      <div class="track" id="track">
-        <a class="card" href="services.html#isolation"><div class="img"><img src="img/service-isolation.jpg" alt=""></div><div class="body"><div><h3>Isolation</h3><small>Par l'extérieur (ITE)</small></div></div></a>
-        <a class="card" href="services.html#crepi"><div class="img"><img src="img/service-crepi.jpg" alt=""></div><div class="body"><div><h3>Crépi</h3><small>Taloché, ribé, texturé…</small></div></div></a>
-        <a class="card" href="services.html#pierre"><div class="img"><img src="img/service-pierre.jpg" alt=""></div><div class="body"><div><h3>Pierre</h3><small>Pose et rénovation</small></div></div></a>
-        <a class="card" href="services.html#brique"><div class="img"><img src="img/service-brique.jpg" alt=""></div><div class="body"><div><h3>Brique</h3><small>Brique et briquette</small></div></div></a>
-        <a class="card" href="services.html#peinture"><div class="img"><img src="img/service-peinture.jpg" alt=""></div><div class="body"><div><h3>Peinture</h3><small>Peinture extérieure</small></div></div></a>
-        <a class="card" href="services.html#entretien"><div class="img"><img src="img/service-nettoyage.jpg" alt=""></div><div class="body"><div><h3>Entretien</h3><small>Lavage à haute pression</small></div></div></a>
-        <a class="card" href="services.html#facade-ventilee"><div class="img"><img src="img/service-ventilee.jpg" alt=""></div><div class="body"><div><h3>Façade ventilée</h3><small>Maison ou immeuble</small></div></div></a>
-        <a class="card" href="services.html#carbonatation"><div class="img"><img src="img/service-carbonatation.jpg" alt=""></div><div class="body"><div><h3>Carbonatation</h3><small>Protection anti-carbonatation</small></div></div></a>
-      </div>
-      <a class="btn btn-ghost all" href="services.html">Voir tous nos services <svg><use href="#i-arrow"/></svg></a>
-    </div>
-  </section>
-
-  <!-- Déroulement -->
-  <section class="deroule on-dark" id="etapes">
-    <div class="wrap">
-      <span class="eyebrow">Comment ça se passe</span>
-      <h2>Un chantier en 4 étapes.</h2>
-      <ol>
-        <li><span class="n">01</span><b>Étudier votre projet</b><p>Nous venons voir votre façade et écoutons vos besoins. La visite est gratuite.</p></li>
-        <li><span class="n">02</span><b>Définir la bonne solution</b><p>Nous vous conseillons et vous remettons un devis clair et détaillé.</p></li>
-        <li><span class="n">03</span><b>Réaliser dans les règles de l'art</b><p>Nous planifions, protégeons les abords et suivons le chantier de près.</p></li>
-        <li><span class="n">04</span><b>Réception du chantier</b><p>Nous contrôlons les finitions et faisons le tour des travaux avec vous.</p></li>
-      </ol>
-    </div>
-  </section>
-
-  <!-- Devis -->
-  <section class="devis-b" id="devis">
-    <div class="wrap">
-      <div class="carte">
-        <div class="volet on-dark">
-          <span class="eyebrow">Devis gratuit</span>
-          <h2>Parlons de votre projet.</h2>
-          <p>Décrivez-nous votre façade en quelques mots. Nathan vous recontacte pour organiser une visite sur place.</p>
-          <p class="gratuit"><svg><use href="#i-house"/></svg><span><b>Visite, conseil et devis gratuits</b>, sans engagement.</span></p>
-          <div class="liens">
-            <a href="tel:+41782302841"><svg><use href="#i-phone"/></svg>+41 78 230 28 41</a>
-            <a href="mailto:info@ngfacades.ch"><svg><use href="#i-mail"/></svg>info@ngfacades.ch</a>
-          </div>
-          <div class="personne">
-            <img src="img/nathan.jpg" alt="Portrait de Nathan Guedj">
-            <div><b>Nathan Guedj</b><span>Ingénieur en construction,<br>directeur</span></div>
-          </div>
-        </div>
-        <form id="form-b">
-          <p class="form-titre">Votre demande</p>
-          <div class="field"><label for="b-nom">Nom et prénom</label><input id="b-nom" name="nom" autocomplete="name" required></div>
-          <div class="field"><label for="b-tel">Téléphone</label><input id="b-tel" name="telephone" type="tel" autocomplete="tel"></div>
-          <div class="field full"><label for="b-email">E-mail</label><input id="b-email" name="email" type="email" autocomplete="email" required></div>
-          <div class="field"><label for="b-type">Type de bâtiment</label><select id="b-type" name="batiment"><option>Maison</option><option>Immeuble</option><option>Commerce / bureau</option><option>Autre</option></select></div>
-          <div class="field"><label for="b-travaux">Travaux souhaités</label><select id="b-travaux" name="travaux"><option>Je ne sais pas encore</option><option>Isolation</option><option>Crépi</option><option>Pierre</option><option>Brique</option><option>Peinture</option><option>Entretien / lavage</option><option>Façade ventilée</option><option>Autre</option></select></div>
-          <div class="field full"><label for="b-msg">Votre message</label><textarea id="b-msg" name="message" placeholder="Adresse du bien, état de la façade, délai souhaité…"></textarea></div>
-          <input type="checkbox" name="botcheck" id="b-botcheck" tabindex="-1" autocomplete="off" hidden>
-          <div class="form-foot"><button class="btn btn-primary" type="submit" id="b-envoyer">Envoyer ma demande <svg><use href="#i-arrow"/></svg></button></div>
-          <p class="merci" id="merci-b" role="alert" hidden></p>
-          <div class="confirmation" id="confirmation" role="status" tabindex="-1" hidden>
-            <span class="coche"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-            <h3>Merci, votre demande est bien envoyée.</h3>
-            <p id="confirmation-texte">Nous vous recontactons dès que possible.</p>
-            <button class="btn btn-ghost" type="button" id="b-autre">Envoyer une autre demande</button>
-          </div>
-        </form>
-      </div>
-    </div>
-  </section>
 </main>
 
 <footer class="on-dark">
@@ -417,7 +322,7 @@ footer a:hover{color:var(--moutarde-clair)}
         <li><a href="index.html#histoire">À propos</a></li>
         <li><a href="services.html">Nos services</a></li>
         <li><a href="realisations.html">Nos réalisations</a></li>
-        <li><a href="#devis">Devis gratuit</a></li>
+        <li><a href="index.html#devis">Devis gratuit</a></li>
       </ul>
     </div>
     <div>
