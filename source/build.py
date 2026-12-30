@@ -1,9 +1,13 @@
 import os,re,shutil
 P=lambda n: open(f"parts/{n}").read()
-HEAD='''<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap">
-'''
+HEAD='''<link rel="preload" href="fonts/poppins-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:'Poppins';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/poppins-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'Poppins';font-style:normal;font-weight:500;font-display:swap;src:url(fonts/poppins-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:'Poppins';font-style:normal;font-weight:600;font-display:swap;src:url(fonts/poppins-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:'Poppins';font-style:normal;font-weight:700;font-display:swap;src:url(fonts/poppins-latin-700-normal.woff2) format('woff2')}
+</style>
+'''  # police hébergée dans fonts/ ; balises canonical, og et ld+json ajoutées dans les pages publiées (30.12.2026)
 def header(active,devis='#devis'):
     cur=lambda k:' aria-current="page"' if k==active else ''
     return f'''<header class="header" id="top">
@@ -26,10 +30,10 @@ it=iter(ids)
 home=re.sub(r'<a class="card" href="#services">',lambda m:f'<a class="card" href="services.html#{next(it)}">',home)
 home=home.replace('<a class="btn btn-ghost all" href="#services">','<a class="btn btn-ghost all" href="services.html">')
 PAGES={
- "index":dict(title="NG Façades – Accueil",desc="NG Façades : création, rénovation et isolation de façades à Genève et à Lausanne. Visite sur place et devis gratuits.",active="accueil",label="page d'accueil",css="",main=home+P("deroule.html")),
- "services":dict(title="NG Façades – Nos services",desc="Isolation, crépi, pierre, brique, peinture, entretien, façade ventilée et protection anti-carbonatation : les services de NG Façades à Genève et à Lausanne.",active="services",label="page Nos services",css=P("pagehead.css")+P("services-b.css"),main=P("services-b.html")+P("deroule.html")),
- "realisations":dict(title="NG Façades – Nos réalisations",desc="Découvrez des chantiers de façades réalisés par NG Façades : isolation, crépi, peinture, façade ventilée et entretien.",active="realisations",label="page Nos réalisations",note="vrais chantiers",css=P("pagehead.css")+P("realisations.css"),main=P("realisations.html")),
- "mentions-legales":dict(title="NG Façades – Mentions légales",desc="Mentions légales et politique de confidentialité du site NG Façades.",active="",label="page Mentions légales et confidentialité",css=P("legal.css"),main=P("legal.html"),contact=False,note="passages surlignés à compléter"),
+ "index":dict(title="Façades et isolation à Genève et Lausanne | NG Façades",desc="NG Façades crée, rénove et isole les façades de maisons et d'immeubles à Genève et à Lausanne : crépi, pierre, peinture, isolation par l'extérieur. Visite sur place et devis gratuits.",active="accueil",label="page d'accueil",css="",main=home+P("deroule.html")),
+ "services":dict(title="Isolation, crépi et rénovation de façade | NG Façades",desc="Isolation, crépi, pierre, brique, peinture, entretien, façade ventilée et protection anti-carbonatation : les services de NG Façades à Genève et à Lausanne.",active="services",label="page Nos services",css=P("pagehead.css")+P("services-b.css"),main=P("services-b.html")+P("deroule.html")),
+ "realisations":dict(title="Nos réalisations de façades à Genève | NG Façades",desc="Découvrez des chantiers de façades réalisés par NG Façades : isolation, crépi, peinture, façade ventilée et entretien.",active="realisations",label="page Nos réalisations",note="vrais chantiers",css=P("pagehead.css")+P("realisations.css"),main=P("realisations.html")),
+ "mentions-legales":dict(title="Mentions légales | NG Façades",desc="Mentions légales et politique de confidentialité du site NG Façades.",active="",label="page Mentions légales et confidentialité",css=P("legal.css"),main=P("legal.html"),contact=False,note="passages surlignés à compléter"),
 }
 def page(k):
     p=PAGES[k]
