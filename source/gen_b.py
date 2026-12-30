@@ -77,8 +77,8 @@ h="""  <!-- Titre de page -->
   <section class="page-head on-dark">
     <div class="wrap">
       <span class="eyebrow">Nos services</span>
-      <h1>De la première visite à la réception du chantier.</h1>
-      <p>Création, rénovation, isolation et entretien de façades à Genève et à Lausanne, pour les maisons comme pour les immeubles.</p>
+      <h1>Façade et isolation à Genève et à Lausanne.</h1>
+      <p>De la première visite à la réception du chantier : création, rénovation, isolation et entretien de façades, pour les maisons comme pour les immeubles.</p>
     </div>
   </section>
 

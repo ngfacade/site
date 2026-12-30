@@ -137,7 +137,7 @@ textarea{min-height:130px;resize:vertical}
 .confirmation{grid-column:1/-1;display:grid;justify-items:start;gap:16px;padding-block:24px;outline:none}
 .confirmation .coche{width:44px;height:44px;border-radius:50%;background:var(--moutarde);color:var(--graphite);display:grid;place-items:center}
 .confirmation .coche svg{width:22px;height:22px}
-.confirmation h3{font-size:clamp(1.5rem,2.6vw,2rem);line-height:1.2;max-width:14em}
+.confirmation .titre{margin:0;font-weight:600;text-wrap:balance;font-size:clamp(1.5rem,2.6vw,2rem);line-height:1.2;max-width:14em}
 .confirmation p{color:var(--texte-doux);font-size:1.05rem}
 .confirmation .btn{margin-top:8px}
 
@@ -187,7 +187,7 @@ footer{background:var(--graphite);color:var(--chaux)}
 footer .wrap{display:grid;grid-template-columns:1.3fr 1fr 1.3fr 1fr;gap:40px;padding-block:64px 40px}
 footer .logo img{height:44px;width:auto}
 footer .baseline{margin-top:16px;font-size:.88rem;color:var(--enduit)}
-footer h4{margin:0 0 16px;font-size:.78rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--moutarde-clair)}
+footer .ft{margin:0 0 16px;font-size:.78rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--moutarde-clair)}
 footer ul{list-style:none;margin:0;padding:0;display:grid;gap:10px;font-size:.92rem}
 footer a{text-decoration:none}
 footer a:hover{color:var(--moutarde-clair)}
@@ -322,7 +322,7 @@ footer a:hover{color:var(--moutarde-clair)}
       <p class="baseline">Créer, rénover et isoler vos façades.</p>
     </div>
     <div>
-      <h4>Découvrir</h4>
+      <p class="ft">Découvrir</p>
       <ul>
         <li><a href="index.html#histoire">À propos</a></li>
         <li><a href="services.html">Nos services</a></li>
@@ -331,7 +331,7 @@ footer a:hover{color:var(--moutarde-clair)}
       </ul>
     </div>
     <div>
-      <h4>Parlons de votre projet</h4>
+      <p class="ft">Parlons de votre projet</p>
       <ul>
         <li><a href="mailto:info@ngfacades.ch">info@ngfacades.ch</a></li>
         <li><a href="tel:+41782302841">+41 78 230 28 41</a></li>
@@ -339,7 +339,7 @@ footer a:hover{color:var(--moutarde-clair)}
       </ul>
     </div>
     <div>
-      <h4>Restons connectés</h4>
+      <p class="ft">Restons connectés</p>
       <div class="socials">
         <a href="https://www.instagram.com/ngfacades/" target="_blank" rel="noopener" aria-label="Instagram"><svg><use href="#i-ig"/></svg></a>
         <a href="https://www.facebook.com/profile.php?id=61594982879251" target="_blank" rel="noopener" aria-label="Facebook"><svg><use href="#i-fb"/></svg></a>
